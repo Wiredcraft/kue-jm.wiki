@@ -60,7 +60,7 @@ Job-->client: ok
 | {q}:ids | string | the job id counter
 | {q}:job:types | set | all job types
 | {q}:jobs | zset | all zid(internal id in special format) with score(priority)
-| {q}:<jt>:jobs | list | jt is the job type, all jobs under a certain job type
-| {q}:job:<jt>:inactive | zset | inactive jobs of a certain job type
+| {q}:\<jt\>:jobs | list | jt is the job type, all jobs under a certain job type
+| {q}:job:\<jt\>:inactive | zset | inactive jobs of a certain job type
 | {q}:jobs:inactive | zset | all inactive jobs
-| {q}:job:<job-id> | hash | the job detail
+| {q}:job:\<job-id\> | hash | the job detail
